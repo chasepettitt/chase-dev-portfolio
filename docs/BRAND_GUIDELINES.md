@@ -1,5 +1,5 @@
 
-# Chase.dev — Brand Guidelines
+# Chase.dev - Brand Guidelines
 
 ## Overview
 
