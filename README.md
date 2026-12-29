@@ -72,7 +72,9 @@ Each project will be categorised according to its technical complexity.
 | Figma | Design, wireframing and prototyping |
 | HTML5 | Semantic page structure |
 | CSS3 | Styling, responsive layouts and animations |
-| JavaScript | Interactive functionality and filtering |
+| JavaScript / TypeScript | Interactive functionality and filtering |
+| React | Component-based interface |
+| Vite | Local development and build tooling |
 | GitHub API | Dynamic project data |
 | Git | Version control |
 | GitHub Pages | Planned deployment |
@@ -89,8 +91,9 @@ The visual identity combines dark backgrounds, lavender accents, bold typography
 | Graphite | Cards and secondary surfaces |
 | Electric Lavender | Primary accent and interactive elements |
 | Soft Lilac | Secondary accents |
-| Off White | Primary text |
+| Off-White | Primary text |
 | Muted Grey | Secondary text |
+| Subtle Border | Borders and dividers |
 
 ### Typography
 
@@ -152,7 +155,7 @@ A beginner-friendly camera finder exploring how plain language, guided questions
 
 ### Phase 1 - Brand identity
 
-- [x] Create personal brand identity
+- [ ] Finalise personal brand identity and guidelines
 - [x] Establish colour palette
 - [x] Define typography system
 - [x] Design primary logo and brand icon
@@ -209,7 +212,7 @@ Through this project, I aim to develop my understanding of:
 
 ## Project status
 
-This project is currently in the design and planning stage.
+Brand guidelines and website design are in progress. A React and TypeScript foundation has been started locally; implementation and testing are not yet verified on the main branch.
 
 Development progress, design decisions and improvements will be documented throughout the project.
 
@@ -217,7 +220,7 @@ Development progress, design decisions and improvements will be documented throu
 
 Use the [issue tracker](https://github.com/chasepettitt/chase-dev-portfolio/issues) for planned work and acceptance criteria. The roadmap above describes intended features, not verified implementation.
 
-Project metadata conventions are documented in [the metadata guide](docs/PROJECT_METADATA.md). Design decisions and testing evidence should be recorded as the project progresses.
+Read the [brand guidelines](docs/BRAND_GUIDELINES.md), [contribution conventions](CONTRIBUTING.md) and [project metadata guide](docs/PROJECT_METADATA.md). Track brand identity progress in [issue #13](https://github.com/chasepettitt/chase-dev-portfolio/issues/13). Design decisions and testing evidence should be recorded as the project progresses.
 
 ---
 
