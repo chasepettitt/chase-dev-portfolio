@@ -1,4 +1,4 @@
-![Chase.dev — Personal Portfolio](./portfolio-banner.png)
+![Chase.dev - Personal Portfolio](./portfolio-banner.png)
 
 # chase.dev
 
@@ -136,7 +136,7 @@ The website will aim to meet WCAG 2.2 Level AA standards.
 
 ## Featured projects
 
-### FOCUS — Camera Finder
+### FOCUS - Camera Finder
 
 A beginner-friendly camera finder exploring how plain language, guided questions and accessible design can help people choose their first camera.
 
@@ -150,7 +150,7 @@ A beginner-friendly camera finder exploring how plain language, guided questions
 
 ## Project roadmap
 
-### Phase 1 — Brand identity
+### Phase 1 - Brand identity
 
 - [x] Create personal brand identity
 - [x] Establish colour palette
@@ -159,7 +159,7 @@ A beginner-friendly camera finder exploring how plain language, guided questions
 - [x] Create GitHub repository
 - [x] Create repository banner
 
-### Phase 2 — Research and design
+### Phase 2 - Research and design
 
 - [ ] Define user needs
 - [ ] Research portfolio experiences
@@ -171,7 +171,7 @@ A beginner-friendly camera finder exploring how plain language, guided questions
 - [ ] Build reusable Figma components
 - [ ] Create interactive prototype
 
-### Phase 3 — Development
+### Phase 3 - Development
 
 - [ ] Establish project structure
 - [ ] Develop semantic HTML
@@ -184,7 +184,7 @@ A beginner-friendly camera finder exploring how plain language, guided questions
 - [ ] Add loading, empty and error states
 - [ ] Create individual case study pages
 
-### Phase 4 — Testing and deployment
+### Phase 4 - Testing and deployment
 
 - [ ] Conduct accessibility testing
 - [ ] Test keyboard navigation
