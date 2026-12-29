@@ -211,6 +211,12 @@ This project is currently in the design and planning stage.
 
 Development progress, design decisions and improvements will be documented throughout the project.
 
+## Working on this project
+
+Use the [issue tracker](https://github.com/chasepettitt/chase-dev-portfolio/issues) for planned work and acceptance criteria. The roadmap above describes intended features, not verified implementation.
+
+Project metadata conventions are documented in [the metadata guide](docs/PROJECT_METADATA.md). Design decisions and testing evidence should be recorded as the project progresses.
+
 ---
 
 ## Author
