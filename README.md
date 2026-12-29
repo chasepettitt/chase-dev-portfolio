@@ -9,6 +9,8 @@ A personal portfolio exploring content design, accessible digital experiences an
 ![Status](https://img.shields.io/badge/Status-In%20Progress-B59BFF?style=flat-square)
 ![Complexity](https://img.shields.io/badge/Complexity-Intermediate-B59BFF?style=flat-square)
 ![Design](https://img.shields.io/badge/Design-Figma-B59BFF?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Content%20Design-B59BFF?style=flat-square)
+![Accessibility Target](https://img.shields.io/badge/Accessibility%20Target-WCAG%202.2%20AA-B59BFF?style=flat-square)
 
 ---
 
