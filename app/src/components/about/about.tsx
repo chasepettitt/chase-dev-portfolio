@@ -1,4 +1,4 @@
-import { Code2, Github, Figma, Atom, FileCode2 } from 'lucide-react'
+import { Code2, GitBranch, PenTool, Atom, FileCode2 } from 'lucide-react'
 import { OrbitingCircles } from '../cosmic/orbiting-circles'
 import { GlowingStarsBackgroundCard } from '../cosmic/glowing-stars'
 import { SparklesCore } from '../cosmic/sparkles'
@@ -16,7 +16,7 @@ export default function About({paused=false}:{paused?:boolean}) {
           <h2 id="about-title" className="sparkle-heading">Curiosity is where it all begins.{!reduced && !paused && <span aria-hidden="true"><SparklesCore background="transparent" particleColor="#B59BFF" particleDensity={24} minSize={0.5} maxSize={1.5} speed={0.5} /></span>}</h2>
         </div>
         <div className="about-grid">
-          <div className="about-artwork"><img src={moon} alt="" /><OrbitingCircles radius={130} duration={48} iconSize={32}><Figma size={18}/><Atom size={18}/><Github size={18}/><Code2 size={18}/><FileCode2 size={18}/></OrbitingCircles></div>
+          <div className="about-artwork"><img src={moon} alt="" /><OrbitingCircles radius={130} duration={48} iconSize={32}><PenTool size={18}/><Atom size={18}/><GitBranch size={18}/><Code2 size={18}/><FileCode2 size={18}/></OrbitingCircles></div>
           <div className="about-copy">
             <h3>Hi, I'm Chase.</h3>
             <p className="body-large text-muted">I work in the Civil Service and explore the intersection of content design, development and accessibility. I enjoy turning complex information into clear, thoughtful digital experiences that put people first.</p>
