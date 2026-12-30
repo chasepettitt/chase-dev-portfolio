@@ -1,3 +1,4 @@
+import { ArrowLeft } from 'lucide-react'
 import moon from '../../assets/moon.svg'
 import './about.css'
 
@@ -5,7 +6,7 @@ export default function AboutPage() {
   return (
     <article className="section about about-detail">
       <div className="container about-inner">
-        <a className="project-link" href="#home">Back to home</a>
+        <a className="about-back" href="#home"><ArrowLeft size={18} aria-hidden="true" /> Home</a>
         <div className="about-heading">
           <p className="eyebrow">Behind the pixels</p>
           <h1>Hi, I'm Chase.</h1>
