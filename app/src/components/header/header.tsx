@@ -18,7 +18,6 @@ export default function Header() {
 
         <a className="header-cta" href="#contact">
           Get in touch
-          <span aria-hidden="true">↗</span>
         </a>
 
       </div>
