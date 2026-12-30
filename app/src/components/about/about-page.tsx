@@ -9,7 +9,7 @@ export default function AboutPage() {
         <a className="about-back" href="#home"><ArrowLeft size={18} aria-hidden="true" /> Home</a>
         <div className="about-heading">
           <p className="eyebrow">Behind the pixels</p>
-          <h1 className="about-editorial-title">Hi, I'm Chase.</h1><p className="body-lead text-muted">Curiosity, creativity and a belief that digital experiences should work for everyone.</p>
+          <h1 className="about-editorial-title">Hi, I'm Chase.</h1><p className="about-roles"><span className="about-roles-accessible">I'm a content designer, developer, civil servant, dog mum and photographer.</span><span aria-hidden="true">I'm a</span><span className="about-role-window" aria-hidden="true"><span className="about-role-track"><span>content designer</span><span>developer</span><span>civil servant</span><span>dog mum</span><span>photographer</span><span>content designer</span></span></span></p><p className="body-lead text-muted">Curiosity, creativity and a belief that digital experiences should work for everyone.</p>
         </div>
         <div className="about-grid">
           <div className="about-artwork"><img src={moon} alt="" /></div>
