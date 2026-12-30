@@ -19,6 +19,25 @@ function FilterIcon({ category }: { category: Category }) {
   )
 }
 
+const optionPaths: Record<string, string> = {
+  'UI/UX design': 'M12 19l7-7-7-7-7 7 7 7ZM12 5V2M5 12H2M19 12h3M12 19v3',
+  'Content design': 'M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6',
+  Development: 'm8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16',
+  Accessibility: 'M12 8v6m-7-4 7 2 7-2M8 21l4-7 4 7M12 3a2 2 0 1 0 0 4 2 2 0 1 0 0-4',
+  Figma: 'M12 3H8a4 4 0 0 0 0 8h4V3Zm0 0h4a4 4 0 0 1 0 8h-4M12 11H8a4 4 0 0 0 0 8h4m0-8v9a3 3 0 1 1-3-3m3-2a4 4 0 1 0 8 0 4 4 0 1 0-8 0',
+  'HTML & CSS': 'm8 6-6 6 6 6m8-12 6 6-6 6',
+  JavaScript: 'M3 3h18v18H3zM10 8v7a2 2 0 0 1-4 0M18 9h-3v4h3v4h-3',
+  React: 'M12 2a4 10 0 1 0 0 20 4 10 0 1 0 0-20M3 7a4 10-60 1 0 18 10A4 10-60 1 0 3 7M3 17A4 10 60 1 0 21 7 4 10 60 1 0 3 17M12 12h.01',
+  TypeScript: 'M3 3h18v18H3zM6 9h7M9.5 9v8M18 9h-3v4h3v4h-3',
+  Beginner: 'M5 20v-4',
+  Intermediate: 'M5 20v-4M12 20V10',
+  Advanced: 'M5 20v-4M12 20V10M19 20V4',
+}
+
+function OptionIcon({ value }: { value: string }) {
+  return <svg className="filter-option-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d={optionPaths[value] || 'M5 12h14'} /></svg>
+}
+
 export default function Projects() {
   const [open, setOpen] = useState<Category | null>(null)
   const [selected, setSelected] = useState(emptySelection)
@@ -58,7 +77,7 @@ export default function Projects() {
           </div>
           <div id="filter-options" hidden={!open}>
             {open && <div className="filter-options" role="group" aria-label={open}>
-              {filterOptions[open].map(value => <button key={value} type="button" className="filter-chip" aria-pressed={selected[open].includes(value)} onClick={() => toggle(open, value)}>{value}</button>)}
+              {filterOptions[open].map(value => <button key={value} type="button" className="filter-chip" aria-pressed={selected[open].includes(value)} onClick={() => toggle(open, value)}><OptionIcon value={value} />{value}</button>)}
             </div>}
           </div>
         </div>
