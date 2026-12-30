@@ -102,3 +102,8 @@
 @media (min-width: 768px) and (max-width: 1023px) {
   .hero .display-lg { font-size: var(--text-4xl); }
 }
+
+.hero-typing { color: var(--color-lilac, #E3DAFF); font-size: 16px; line-height: 24px; min-height: 48px; margin: 0; }
+.hero-typing-cursor { display: inline-block; width: 2px; height: 1em; margin-left: 4px; vertical-align: -.12em; background: #B59BFF; animation: typing-cursor 1s step-end infinite; }
+@keyframes typing-cursor { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .hero-typing-cursor { animation: none; } }
