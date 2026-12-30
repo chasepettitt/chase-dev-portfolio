@@ -1,6 +1,6 @@
 # Chase.dev - Design handoff
 
-Status: homepage prototype established; final audit and implementation outstanding. Updated 30 December 2026.
+Status: 15 reference layouts established; structural audit passed; visual playback and implementation outstanding. Updated 30 December 2026.
 
 ## Design sources
 
@@ -23,6 +23,18 @@ Maximum content width 1280px. Reference breakpoints 768px and 1024px. Use fluid 
 
 Homepage sections: navigation, hero, projects, about, contact and footer. Desktop gallery uses a two-card featured row with hover expansion; tablet and mobile stack cards. Mobile navigation has visible Home, Projects and About links.
 
+## Page inventory
+
+| Page | Desktop | Tablet | Mobile |
+| --- | --- | --- | --- |
+| Home | 8:4 | 8:5 | 8:6 |
+| FOCUS | 86:457 | 96:624 | 96:926 |
+| Nest | 86:530 | 96:697 | 96:999 |
+| Chase.dev | 86:604 | 96:771 | 96:1073 |
+| About | 86:714 | 96:881 | 96:1183 |
+
+Node IDs refer to the website Figma file. Case studies include role, tools, status, working user needs, design decisions and accessibility considerations. Nest is an early-stage concept; do not present hypotheses as research findings.
+
 ## Prototype evidence
 
 - [x] Three homepage layouts created.
@@ -30,9 +42,14 @@ Homepage sections: navigation, hero, projects, about, contact and footer. Deskto
 - [x] 17 section navigation connections configured; owner confirmed prototype works.
 - [x] Mobile filter category expansion and chip selection/deselection confirmed by owner.
 - [x] Clear all filters control added visually across reference widths.
-- [x] Initial structural audit detected no normal-flow overflow at the three reference widths before latest clear-control edit.
-- [ ] Retest all widths after latest edits, including 320, 1024 and 1920px.
-- [ ] Review hover, focus, icons, actual-size legibility and contrast.
+- [x] All 15 reference layouts inspected after case study refinement: zero detected normal-flow overflow and zero missing destination references.
+- [x] Earlier temporary homepage resize tests at 320 and 1024px detected no normal-flow overflow. 1920px revealed left alignment; desktop section constraints subsequently corrected.
+- [x] Desktop section overlap corrected; section layer order matches reading order.
+- [x] Project link arrows replaced with proportionally scaled 16px Lucide instances; sample screenshots checked.
+- [x] Detail-page navigation and return-to-home connections configured.
+- [ ] Repeat intermediate-width checks after final edits; verify 1920px centring.
+- [ ] Live playback of new detail navigation, hover and focus states; actual-size legibility and complete contrast review.
+- Projects links on detail pages currently return to homepage rather than directly to gallery. Three redundant About self-navigation actions were rejected. No claim of complete prototype playback.
 
 ## Development requirements
 
@@ -42,10 +59,8 @@ GitHub integration: retain issue #7 requirements for loading, errors, pagination
 
 ## Remaining design decisions
 
-- Case study pages for FOCUS, Nest and Chase.dev.
-- Dedicated About page.
+- Add genuine project screenshots, research evidence and outcomes when available.
 - Confirm contact email and LinkedIn destination.
-- Replace inconsistent project link arrows with Lucide icons.
 - Confirm project metadata and empty state copy.
 
 ## Acceptance and validation
