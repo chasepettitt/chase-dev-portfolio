@@ -1,4 +1,4 @@
-![Chase.dev — Personal Portfolio](./portfolio-banner.png)
+![Chase.dev - Personal Portfolio](./portfolio-banner.png)
 
 # chase.dev
 
@@ -72,7 +72,9 @@ Each project will be categorised according to its technical complexity.
 | Figma | Design, wireframing and prototyping |
 | HTML5 | Semantic page structure |
 | CSS3 | Styling, responsive layouts and animations |
-| JavaScript | Interactive functionality and filtering |
+| JavaScript / TypeScript | Interactive functionality and filtering |
+| React | Component-based interface |
+| Vite | Local development and build tooling |
 | GitHub API | Dynamic project data |
 | Git | Version control |
 | GitHub Pages | Planned deployment |
@@ -89,8 +91,9 @@ The visual identity combines dark backgrounds, lavender accents, bold typography
 | Graphite | Cards and secondary surfaces |
 | Electric Lavender | Primary accent and interactive elements |
 | Soft Lilac | Secondary accents |
-| Off White | Primary text |
+| Off-White | Primary text |
 | Muted Grey | Secondary text |
+| Subtle Border | Borders and dividers |
 
 ### Typography
 
@@ -136,7 +139,7 @@ The website will aim to meet WCAG 2.2 Level AA standards.
 
 ## Featured projects
 
-### FOCUS — Camera Finder
+### FOCUS - Camera Finder
 
 A beginner-friendly camera finder exploring how plain language, guided questions and accessible design can help people choose their first camera.
 
@@ -150,16 +153,16 @@ A beginner-friendly camera finder exploring how plain language, guided questions
 
 ## Project roadmap
 
-### Phase 1 — Brand identity
+### Phase 1 - Brand identity
 
-- [x] Create personal brand identity
+- [ ] Finalise personal brand identity and guidelines
 - [x] Establish colour palette
 - [x] Define typography system
 - [x] Design primary logo and brand icon
 - [x] Create GitHub repository
 - [x] Create repository banner
 
-### Phase 2 — Research and design
+### Phase 2 - Research and design
 
 - [ ] Define user needs
 - [ ] Research portfolio experiences
@@ -171,7 +174,7 @@ A beginner-friendly camera finder exploring how plain language, guided questions
 - [ ] Build reusable Figma components
 - [ ] Create interactive prototype
 
-### Phase 3 — Development
+### Phase 3 - Development
 
 - [ ] Establish project structure
 - [ ] Develop semantic HTML
@@ -184,7 +187,7 @@ A beginner-friendly camera finder exploring how plain language, guided questions
 - [ ] Add loading, empty and error states
 - [ ] Create individual case study pages
 
-### Phase 4 — Testing and deployment
+### Phase 4 - Testing and deployment
 
 - [ ] Conduct accessibility testing
 - [ ] Test keyboard navigation
@@ -209,7 +212,7 @@ Through this project, I aim to develop my understanding of:
 
 ## Project status
 
-This project is currently in the design and planning stage.
+Brand guidelines and website design are in progress. A React and TypeScript foundation has been started locally; implementation and testing are not yet verified on the main branch.
 
 Development progress, design decisions and improvements will be documented throughout the project.
 
@@ -217,7 +220,7 @@ Development progress, design decisions and improvements will be documented throu
 
 Use the [issue tracker](https://github.com/chasepettitt/chase-dev-portfolio/issues) for planned work and acceptance criteria. The roadmap above describes intended features, not verified implementation.
 
-Project metadata conventions are documented in [the metadata guide](docs/PROJECT_METADATA.md). Design decisions and testing evidence should be recorded as the project progresses.
+Read the [brand guidelines](docs/BRAND_GUIDELINES.md), [contribution conventions](CONTRIBUTING.md) and [project metadata guide](docs/PROJECT_METADATA.md). Track brand identity progress in [issue #13](https://github.com/chasepettitt/chase-dev-portfolio/issues/13). Design decisions and testing evidence should be recorded as the project progresses.
 
 ---
 
