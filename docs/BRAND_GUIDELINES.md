@@ -143,6 +143,10 @@ Use established artwork and typography across the portfolio, case studies and so
 
 - 01 - Brand Foundations
 - 02 - Brand Assets: logo system, icon library, graphic elements, UI components, guideline components and brand applications.
+## Figma organisation
+
+- 01 - Brand Foundations
+- 02 - Brand Assets: logo system, icon library, UI components and brand applications.
 - 03 - Social Media (currently empty)
 - 04 - Archive
 
@@ -151,7 +155,22 @@ Existing matching solid palette colours were linked to saved variables across th
 ## Progress
 
 All 13 Figma guideline sections are populated in draft. The active boards have 1,318 additional exact-value spacing and radius bindings from the final pass, with 1,112 existing bindings preserved, 347 off-scale values retained and no binding errors. Collections contain 19 colours, 30 typography variables, 13 spacing variables and 6 radius variables (68 total). Final visual review, logo transparency correction, actual-size legibility, library publication, export verification and implementation accessibility testing remain outstanding. See [issue #13](https://github.com/chasepettitt/chase-dev-portfolio/issues/13).
+See [issue #13](https://github.com/chasepettitt/chase-dev-portfolio/issues/13) for the remaining brand guidelines checklist. Tone of voice is marked complete by the owner; detailed guidance remains to be transcribed into this document.
 
 ## Design resources
 
 [Brand guidelines in Figma](https://www.figma.com/design/NNoXTjLTvbozAj3P9nSFae)
+
+## Colour palette
+
+The Chase.dev colour palette balances depth, clarity and personality through dark foundations and soft lavender accents.
+
+| Colour | HEX | CSS token |
+| --- | --- | --- |
+| Midnight | `#101014` | `--color-midnight` |
+| Graphite | `#1C1C24` | `--color-graphite` |
+| Electric Lavender | `#B59BFF` | `--color-lavender` |
+| Soft Lilac | `#E3DAFF` | `--color-lilac` |
+| Off-White | `#F5F5F7` | `--color-off-white` |
+| Muted Grey | `#A1A1AA` | `--color-muted-grey` |
+| Subtle Border | `#34343F` | `--color-border-subtle` |
