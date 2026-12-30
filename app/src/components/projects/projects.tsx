@@ -60,6 +60,7 @@ export default function Projects() {
                   <p className="eyebrow">{project.discipline} / {project.technology}</p>
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
+                  <a className="project-link" href={"#project/" + project.id} aria-label={"View project: " + project.title}>View project <span aria-hidden="true">↗</span></a>
                 </div>
               </article>
             ))}
