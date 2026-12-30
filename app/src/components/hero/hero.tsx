@@ -1,3 +1,4 @@
+import { ShootingStars } from '../cosmic/shooting-stars'
 
 import moon from '../../assets/moon.svg'
 import { GradientText } from '@animate-ui/react/primitives/texts/gradient'
@@ -6,6 +7,7 @@ import './hero.css'
 export default function Hero() {
   return (
     <section className="hero section" aria-labelledby="hero-title">
+      <ShootingStars />
       <div className="container hero-inner">
 
         <div className="hero-content">
