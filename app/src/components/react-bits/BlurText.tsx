@@ -251,13 +251,13 @@ const BlurText = ({
   fromColor,
   focusOnHover = false
 }: BlurTextProps) => {
-  const ref = useRef<HTMLParagraphElement>(null);
+  const ref = useRef<HTMLSpanElement>(null);
   const [phase, setPhase] = useState<Phase>(() => startPhase(trigger));
-  const firstPhase = useRef(phase).current;
+  const [firstPhase] = useState(phase);
   const [focusWord, setFocusWord] = useState(-1);
   const settledRef = useRef(phase === 'rest');
   const completeRef = useRef(onAnimationComplete);
-  completeRef.current = onAnimationComplete;
+  useEffect(() => { completeRef.current = onAnimationComplete; }, [onAnimationComplete]);
 
   const fx = useMemo(() => buildEffect(effect, direction, blur, distance), [effect, direction, blur, distance]);
 
@@ -310,12 +310,12 @@ const BlurText = ({
   useEffect(() => {
     if (phase !== 'from') return undefined;
     if (trigger === 'load') {
-      setPhase('in');
-      return undefined;
+      const frame = requestAnimationFrame(() => setPhase('in'));
+      return () => cancelAnimationFrame(frame);
     }
     if (trigger === 'hover' || trigger === 'click') {
-      setPhase('rest');
-      return undefined;
+      const frame = requestAnimationFrame(() => setPhase('rest'));
+      return () => cancelAnimationFrame(frame);
     }
     const element = ref.current;
     if (!element) return undefined;
@@ -427,7 +427,7 @@ const BlurText = ({
 
   return (
     <MotionConfig reducedMotion="user">
-      <p
+      <span
         ref={ref}
         className={className}
         style={{ display: 'flex', flexWrap: 'wrap', color, cursor: trigger === 'click' ? 'pointer' : undefined }}
@@ -445,7 +445,7 @@ const BlurText = ({
             {indices.map(renderPiece)}
           </span>
         ))}
-      </p>
+      </span>
     </MotionConfig>
   );
 };
