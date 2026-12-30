@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from 'react'
-import { motion, useReducedMotion } from 'motion/react'
+import { motion, useReducedMotion, MotionConfig } from 'motion/react'
 import AboutPage from './components/about/about-page'
 import CaseStudy from './components/case-study/case-study'
 import Header from './components/header/header'
@@ -16,6 +16,7 @@ import './components/cosmic/cosmic.css'
 
 function App() {
   const reduced = useReducedMotion()
+  const [paused, setPaused] = useState(false)
   const [hash, setHash] = useState(window.location.hash)
   const projectId = hash.startsWith('#project/') ? hash.slice(9) : null
   const aboutPage = hash === '#about-me'
@@ -35,8 +36,9 @@ function App() {
     }
   }, [hash, detail])
   return (
-    <>
-      <Starfield />
+    <MotionConfig reducedMotion={paused ? 'always' : 'user'}>
+      <div className={paused ? 'cosmic-paused' : undefined}>
+      {!paused && <Starfield />}
       <ScrollProgressProvider global>
         <ScrollProgress aria-hidden="true" style={{ position: 'fixed', top: 0, left: 0, height: 2, background: '#B59BFF', zIndex: 100, pointerEvents: 'none' }} />
       </ScrollProgressProvider>
@@ -45,9 +47,9 @@ function App() {
       <main id="main-content" tabIndex={-1}>
         <div id="home" />
         <div hidden={Boolean(detail)}>
-          <Hero />
+          <Hero paused={paused} />
           <Projects />
-          <About />
+          <About paused={paused} />
         </div>
         {detail && <motion.div key={detail} initial={reduced ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : 0.25 }}>
           {projectId && <CaseStudy id={projectId} />}
@@ -56,7 +58,9 @@ function App() {
         <Contact />
       </main>
       <Footer />
-    </>
+      <button type="button" className="cosmic-toggle" aria-pressed={paused} onClick={() => setPaused(value => !value)}>{paused ? 'Resume animations' : 'Pause animations'}</button>
+      </div>
+    </MotionConfig>
   )
 }
 
