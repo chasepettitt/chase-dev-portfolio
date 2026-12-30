@@ -25,6 +25,7 @@ export default function CaseStudy({ id }: { id: string }) {
       </dl>
       <section className="case-panel">
         <h2>The problem</h2>
+        {study.motivation && <p>{study.motivation}</p>}
         <p className="eyebrow">Working user need</p>
         <p className="body-large">{study.need}</p>
         <p className="text-muted">This is a working assumption to validate through research.</p>
