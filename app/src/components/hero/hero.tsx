@@ -11,14 +11,10 @@ export default function Hero() {
             Content · Design · Technology
           </p>
 
-          <h1 id="hero-title" className="display-xl">
-            Design with purpose
-            <span className="text-accent">.</span>
+          <h1 id="hero-title" className="display-lg">
+            Design with purpose.
+            <span className="hero-tagline">Build with curiosity.</span>
           </h1>
-
-          <p className="hero-tagline">
-            Build with curiosity.
-          </p>
 
           <p className="hero-description">
             Bringing together content, design and
@@ -28,7 +24,7 @@ export default function Hero() {
 
           <div className="hero-actions">
             <a className="hero-primary" href="#projects">
-              Explore my work
+              View projects
               <span aria-hidden="true">↗</span>
             </a>
 
