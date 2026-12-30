@@ -21,7 +21,7 @@ export default function Header() {
 
         <nav className="site-nav" aria-label="Main navigation">
           <a href="#home" aria-current={current === "#home" ? "location" : undefined}>Home</a>
-          <a href="#projects" aria-current={current === "#projects" ? "location" : undefined}>Projects</a>
+          <a href="#projects" aria-current={(current === "#projects" || current.startsWith("#project/")) ? "location" : undefined}>Projects</a>
           <a href="#about" aria-current={current === "#about" ? "location" : undefined}>About</a>
         </nav>
 
