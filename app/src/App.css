@@ -14,7 +14,7 @@
   .filter-icon, .filter-option-icon, .filter-chevron, .project-link span { transition: transform 220ms ease; }
   .filter-category:hover .filter-icon, .filter-chip:hover .filter-option-icon { transform: scale(1.12); }
   .project-link:hover span, .project-link:focus-visible span { transform: translate(3px,-3px); }
-  .filter-options, .project-card, .project-empty, .case-study, .about-detail { animation: enter-soft 280ms ease-out both; }
+  .filter-options, .project-card, .project-empty { animation: enter-soft 280ms ease-out both; }
   .project-artwork img { transition: transform 450ms ease; }
   @media (hover: hover) and (pointer: fine) { .project-card:hover .project-artwork img { transform: scale(1.025); } }
   .contact-panel { background-size: 140% 140%; background-position: center bottom; transition: background-position 700ms ease; }
@@ -30,3 +30,9 @@
 
 .project-info.project-spotlight { background-color: var(--color-graphite); box-shadow: none; border-radius: 0; }
 @media (forced-colors: active) { .spotlight-card__light, .spotlight-card__edge, .star-border__light { display: none; } }
+
+.site-nav a { position: relative; isolation: isolate; }
+.nav-active-background { position: absolute; inset: 4px; border-radius: 8px; background: rgba(181,155,255,.10); z-index: -1; pointer-events: none; }
+.nav-label { position: relative; }
+.project-link span { display: inline-flex; }
+@media (forced-colors: active) { .nav-active-background { display: none; } }
