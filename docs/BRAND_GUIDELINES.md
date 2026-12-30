@@ -23,15 +23,16 @@ to create meaningful, accessible digital experiences.
 
 ## Colour palette
 
-| Colour | HEX | CSS token |
-| --- | --- | --- |
-| Midnight | #101014 | `--color-midnight` |
-| Graphite | #1C1C24 | `--color-graphite` |
-| Electric Lavender | #B59BFF | `--color-lavender` |
-| Soft Lilac | #E3DAFF | `--color-lilac` |
-| Off-White | #F5F5F7 | `--color-off-white` |
-| Muted Grey | #A1A1AA | `--color-muted-grey` |
-| Subtle Border | #34343F | `--color-border-subtle` |
+| Colour | HEX | CSS token | Figma variable |
+| --- | --- | --- | --- |
+| Midnight | #101014 | `--color-midnight` | `Background/Midnight` |
+| Graphite | #1C1C24 | `--color-graphite` | `Background/Graphite` |
+| Electric Lavender | #B59BFF | `--color-lavender` | `Accent/Electric Lavender` |
+| Soft Lilac | #E3DAFF | `--color-lilac` | `Accent/Soft Lilac` |
+| Off-White | #F5F5F7 | `--color-off-white` | `Text/Off-White` |
+| Muted Grey | #A1A1AA | `--color-muted-grey` | `Text/Muted Grey` |
+| Subtle Border | #34343F | `--color-border-subtle` | `Border/Subtle Border` |
+
 
 ## Typography
 
@@ -61,7 +62,31 @@ Space Grotesk Bold for headings and display; Manrope for body and UI text.
 - Wordmark component: `Logo/Wordmark`, with Appearance variants Brand, Light (Off-White), and Dark (Midnight).
 - Clear space: at least 12% of wordmark width on every side.
 - Proposed minimum digital widths: wordmark 120px; secondary mark 32px. Final actual-size legibility review remains outstanding.
-- Incorrect usage examples are in progress.
+- Incorrect usage: do not distort, recolour, rotate or use low-contrast logo treatments.
+
+## Iconography (in progress)
+
+Use Lucide outline icons with proportional stroke weights.
+
+| Size | Dimensions | Stroke |
+| --- | --- | --- |
+| Small | 16px | 1px |
+| Default | 24px | 1.5px |
+| Large | 32px | 2px |
+
+- Electric Lavender: actions and emphasis.
+- Off-White: general navigation.
+- Muted Grey: supporting information.
+- Functional examples and incorrect usage guidance remain in progress. Review legibility and contrast at actual sizes.
+
+## Figma organisation
+
+- 01 - Brand Foundations
+- 02 - Brand Assets: logo system, icon library, UI components and brand applications.
+- 03 - Social Media (currently empty)
+- 04 - Archive
+
+Existing matching solid palette colours were linked to saved variables across the file (78 new bindings). Variable names were updated without changing IDs or colour values. Gradients, mixed paints, instance overrides and non-matching colours were preserved; this is not a complete audit of every paint.
 
 ## Progress
 
