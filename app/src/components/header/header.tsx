@@ -1,3 +1,4 @@
+import wordmark from '../../assets/wordmark.svg'
 
 import './header.css'
 
@@ -7,7 +8,7 @@ export default function Header() {
       <div className="container header-inner">
 
         <a className="wordmark" href="#home">
-          chase<span>.dev</span>
+          <img src={wordmark} alt="Chase.dev home" width={160} height={36} />
         </a>
 
         <nav className="site-nav" aria-label="Main navigation">
