@@ -1,0 +1,5 @@
+.starfield { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+.starfield-layer { position: absolute; inset: 0 0 -240px; }
+.starfield-layer span { position: absolute; border-radius: 50%; background: #e3daff; }
+.starfield ~ header, .starfield ~ main, .starfield ~ footer { position: relative; z-index: 1; }
+@media (forced-colors: active) { .starfield { display: none; } }
