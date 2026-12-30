@@ -10,7 +10,7 @@
   .hero-visual { animation: moon-enter 850ms ease-out both; }
   .site-nav a[aria-current="location"]::before { animation: nav-dot 220ms ease-out both; }
   .hero-primary, .hero-secondary, .header-cta, .filter-category, .filter-chip, .project-link { transition: background-color 180ms, color 180ms, border-color 180ms, transform 180ms; }
-  .hero-primary:active, .hero-secondary:active, .header-cta:active, .filter-chip:active, .filter-category:active { transform: scale(.97); }
+  .header-cta:active, .filter-chip:active, .filter-category:active { transform: scale(.97); }
   .filter-icon, .filter-option-icon, .filter-chevron, .project-link span { transition: transform 220ms ease; }
   .filter-category:hover .filter-icon, .filter-chip:hover .filter-option-icon { transform: scale(1.12); }
   .project-link:hover span, .project-link:focus-visible span { transform: translate(3px,-3px); }
@@ -26,6 +26,4 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
-.hero-tagline { background: linear-gradient(110deg, var(--color-lavender), var(--color-lilac)); background-clip: text; }
-@supports (background-clip: text) { .hero-tagline { color: transparent; } }
-@media (forced-colors: active) { .hero-tagline { color: CanvasText; background: none; } }
+@media (forced-colors: active) { .hero-tagline { color: CanvasText !important; background: none !important; } }
