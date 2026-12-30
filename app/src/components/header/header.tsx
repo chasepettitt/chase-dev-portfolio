@@ -1,10 +1,18 @@
+import { useEffect, useState } from 'react'
 import wordmark from '../../assets/wordmark.svg'
 
 import './header.css'
 
 export default function Header() {
+  const [current, setCurrent] = useState(window.location.hash || '#home')
+  useEffect(() => {
+    const update = () => setCurrent(window.location.hash || '#home')
+    window.addEventListener('hashchange', update)
+    return () => window.removeEventListener('hashchange', update)
+  }, [])
   return (
     <header className="site-header">
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <div className="container header-inner">
 
         <a className="wordmark" href="#home">
@@ -12,9 +20,9 @@ export default function Header() {
         </a>
 
         <nav className="site-nav" aria-label="Main navigation">
-          <a href="#home">Home</a>
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
+          <a href="#home" aria-current={current === "#home" ? "location" : undefined}>Home</a>
+          <a href="#projects" aria-current={current === "#projects" ? "location" : undefined}>Projects</a>
+          <a href="#about" aria-current={current === "#about" ? "location" : undefined}>About</a>
         </nav>
 
         <a className="header-cta" href="#contact">
