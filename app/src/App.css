@@ -15,8 +15,8 @@
   .filter-category:hover .filter-icon, .filter-chip:hover .filter-option-icon { transform: scale(1.12); }
   .project-link:hover span, .project-link:focus-visible span { transform: translate(3px,-3px); }
   .filter-options, .project-card, .project-empty { animation: enter-soft 280ms ease-out both; }
-  .project-artwork img { transition: transform 450ms ease; }
-  @media (hover: hover) and (pointer: fine) { .project-card:hover .project-artwork img { transform: scale(1.025); } }
+  .project-artwork img { transition: transform 600ms cubic-bezier(.22,1,.36,1); }
+  @media (hover: hover) and (pointer: fine) { .project-card:hover .project-artwork img { transform: scale(1.015); } }
   .contact-panel { background-size: 140% 140%; background-position: center bottom; transition: background-position 700ms ease; }
   .contact-panel:hover, .contact-panel:focus-within { background-position: center center; }
   @supports (animation-timeline: view()) {
