@@ -16,7 +16,7 @@
   .project-link:hover span, .project-link:focus-visible span { transform: translate(3px,-3px); }
   .filter-options, .project-card, .project-empty { animation: enter-soft 280ms ease-out both; }
   .project-artwork img { transition: transform 600ms cubic-bezier(.22,1,.36,1); }
-  @media (hover: hover) and (pointer: fine) { .project-card:hover .project-artwork img { transform: scale(1.015); } }
+  @media (hover: hover) and (pointer: fine) { .project-card:hover .project-artwork:not(.cosmic-artwork) img { transform: scale(1.015); } }
   .contact-panel { background-size: 140% 140%; background-position: center bottom; transition: background-position 700ms ease; }
   .contact-panel:hover, .contact-panel:focus-within { background-position: center center; }
   @supports (animation-timeline: view()) {
@@ -36,3 +36,9 @@
 .nav-label { position: relative; }
 .project-link span { display: inline-flex; }
 @media (forced-colors: active) { .nav-active-background { display: none; } }
+
+.cosmic-artwork { overflow: visible; border: 0; background: transparent; }
+.cosmic-artwork .tilted-card__img { object-fit: contain; }
+.cosmic-artwork .tilted-card__face { border: 1px solid var(--color-border-subtle); background: var(--color-graphite); }
+.cosmic-artwork .tilted-card[data-active] .tilted-card__face { box-shadow: 0 0 24px rgba(181,155,255,.14); }
+@media (prefers-reduced-motion: reduce) { .cosmic-artwork .tilted-card__body { transform: none !important; } }
