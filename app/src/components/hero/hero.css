@@ -1,0 +1,104 @@
+
+.hero {
+  padding-block: var(--space-24);
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, min(41%, 520px));
+  align-items: center;
+  gap: var(--space-16);
+  min-height: 532px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+}
+
+.hero-tagline {
+  display: block;
+  color: var(--color-lavender);
+}
+
+.hero-description {
+  max-width: 100%;
+  font-size: var(--text-md);
+  line-height: 1.4;
+  color: var(--color-off-white);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.hero-primary,
+.hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  min-height: 48px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg);
+  font-weight: var(--weight-medium);
+  text-decoration: none;
+}
+
+.hero-primary {
+  background: var(--color-lavender);
+  color: var(--color-midnight);
+}
+
+.hero-primary:hover {
+  background: var(--color-lilac);
+}
+
+.hero-secondary {
+  min-width: 150px;
+  border: 1.5px solid var(--color-lavender);
+  color: var(--color-lavender);
+}
+
+.hero-secondary:hover {
+  background: var(--color-graphite);
+}
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.moon {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+}
+
+@media (max-width: 1023px) {
+  .hero { padding-block: var(--space-16); }
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: auto;
+    gap: var(--space-10);
+  }
+  .moon { max-width: 400px; }
+}
+@media (max-width: 767px) {
+  .hero .display-lg { font-size: clamp(2.25rem, 12.56vw, 3.0625rem); }
+  .hero-description { font-size: var(--text-sm); }
+  .hero-actions { flex-direction: column; width: 100%; gap: var(--space-3); }
+  .moon { max-width: 280px; }
+}
+
+.hero .eyebrow { color: var(--color-lilac); }
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero .display-lg { font-size: var(--text-4xl); }
+}
