@@ -2,6 +2,8 @@ import focus from '../../assets/focus.svg'
 import nest from '../../assets/nest.svg'
 import chase from '../../assets/chase.svg'
 import { useState } from 'react'
+import { motion, useReducedMotion } from 'motion/react'
+import { ArrowUpRight } from 'lucide-react'
 import { CountingNumber } from '@animate-ui/react/primitives/texts/counting-number'
 import { AutoHeight } from '@animate-ui/react/primitives/effects/auto-height'
 import { filterOptions, projects, type Category } from '../../data/projects'
@@ -43,6 +45,7 @@ function OptionIcon({ value }: { value: string }) {
 }
 
 export default function Projects() {
+  const reduced = useReducedMotion()
   const [open, setOpen] = useState<Category | null>(null)
   const [selected, setSelected] = useState(emptySelection)
   const results = projects.filter(project => categories.every(category =>
@@ -94,7 +97,7 @@ export default function Projects() {
                   <p className="eyebrow">{project.discipline} / {project.technology}</p>
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
-                  <a className="project-link" href={"#project/" + project.id} aria-label={"View project: " + project.title}>View project <span aria-hidden="true">↗</span></a>
+                  <a className="project-link" href={"#project/" + project.id} aria-label={"View project: " + project.title}>View project <motion.span aria-hidden="true" whileHover={reduced ? undefined : { x: 3, y: -3 }}><ArrowUpRight size={16} /></motion.span></a>
                 </SpotlightCard>
               </article>
             ))}
