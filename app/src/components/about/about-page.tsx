@@ -3,7 +3,7 @@ import './about.css'
 
 export default function AboutPage() {
   return (
-    <article className="section about">
+    <article className="section about about-detail">
       <div className="container about-inner">
         <a className="project-link" href="#home">Back to home</a>
         <div className="about-heading">

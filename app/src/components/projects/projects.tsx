@@ -71,7 +71,7 @@ export default function Projects() {
               </button>
             ))}
             <div className="filter-results">
-              <span role="status">{results.length} {results.length === 1 ? 'project' : 'projects'}</span>
+              <span role="status"><span className="filter-count" key={results.length}>{results.length}</span> {results.length === 1 ? 'project' : 'projects'}</span>
               <button type="button" className="filter-clear" onClick={() => setSelected(emptySelection())}>Clear all</button>
             </div>
           </div>

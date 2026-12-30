@@ -54,3 +54,6 @@
   .project-gallery:has(.project-focus:hover):has(.project-nest) { grid-template-columns: minmax(0, 7fr) minmax(0, 3fr); }
   .project-gallery:has(.project-nest:hover):has(.project-focus) { grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); }
 }
+
+.filter-count { display: inline-block; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) { .filter-count { animation: enter-soft 200ms ease-out both; } }
