@@ -13,18 +13,18 @@ export default function About({paused=false}:{paused?:boolean}) {
       <div className="container about-inner">
         <div className="about-heading">
           <p className="eyebrow">Behind the pixels</p>
-          <h2 id="about-title" className="sparkle-heading">Curiosity is where it all begins.{!reduced && !paused && <span aria-hidden="true"><SparklesCore background="transparent" particleColor="#B59BFF" particleDensity={24} minSize={0.5} maxSize={1.5} speed={0.5} /></span>}</h2>
+          <div className="sparkle-heading"><h2 id="about-title">Curiosity is where it all begins.</h2>{!reduced && !paused && <div aria-hidden="true"><SparklesCore background="transparent" particleColor="#B59BFF" particleDensity={24} minSize={0.5} maxSize={1.5} speed={0.5} /></div>}</div>
         </div>
         <div className="about-grid">
-          <div className="about-artwork"><img src={moon} alt="" /><OrbitingCircles radius={130} duration={48} iconSize={32}><PenTool size={18}/><Atom size={18}/><GitBranch size={18}/><Code2 size={18}/><FileCode2 size={18}/></OrbitingCircles></div>
+          <div className="about-artwork"><img src={moon} alt="" /><OrbitingCircles radius={165} duration={56} iconSize={38}><PenTool size={18}/><Atom size={18}/><GitBranch size={18}/><Code2 size={18}/><FileCode2 size={18}/></OrbitingCircles></div>
           <div className="about-copy">
             <h3>Hi, I'm Chase.</h3>
             <p className="body-large text-muted">I work in the Civil Service and explore the intersection of content design, development and accessibility. I enjoy turning complex information into clear, thoughtful digital experiences that put people first.</p>
             <p className="body-large text-muted">Chase.dev is my space to experiment, learn and share the things I build along the way.</p>
             <ul className="about-values text-muted">
-              <li>{paused ? 'Accessibility first' : <GlowingStarsBackgroundCard>Accessibility first</GlowingStarsBackgroundCard>}</li>
-              <li>Design with intention</li>
-              <li>Always learning</li>
+              <li>{paused || reduced ? 'Accessibility first' : <GlowingStarsBackgroundCard>Accessibility first</GlowingStarsBackgroundCard>}</li>
+              <li>{paused || reduced ? 'Design with intention' : <GlowingStarsBackgroundCard>Design with intention</GlowingStarsBackgroundCard>}</li>
+              <li>{paused || reduced ? 'Always learning' : <GlowingStarsBackgroundCard>Always learning</GlowingStarsBackgroundCard>}</li>
             </ul>
             <a className="project-link" href="#about-me">More about me <span aria-hidden="true">↗</span></a>
           </div>
