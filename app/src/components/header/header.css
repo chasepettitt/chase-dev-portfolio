@@ -1,6 +1,5 @@
 
 .site-header {
-  border-bottom: 1px solid var(--color-border-subtle);
   background: var(--color-midnight);
 }
 
@@ -14,7 +13,8 @@
 
 .wordmark {
   font-family: var(--font-heading);
-  font-size: var(--text-xl);
+  font-size: 35.2px;
+  line-height: 1;
   font-weight: var(--weight-bold);
   letter-spacing: var(--tracking-tight);
   color: var(--color-off-white);
@@ -35,8 +35,10 @@
   display: inline-flex;
   align-items: center;
   min-height: 48px;
-  padding-inline: var(--space-3);
-  color: var(--color-muted-grey);
+  padding-inline: var(--space-4);
+  border-radius: var(--radius-md);
+  font-weight: var(--weight-medium);
+  color: var(--color-off-white);
   text-decoration: none;
   font-size: var(--text-sm);
   transition: color 150ms ease;
@@ -50,12 +52,14 @@
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  padding: var(--space-3) var(--space-5);
+  padding: var(--space-3) var(--space-6);
+  justify-content: center;
+  min-width: 150px;
   border-radius: var(--radius-lg);
   min-height: 48px;
   background: var(--color-lavender);
   color: var(--color-midnight);
-  font-weight: var(--weight-semibold);
+  font-weight: var(--weight-medium);
   text-decoration: none;
 }
 
