@@ -2,6 +2,8 @@ import focus from '../../assets/focus.svg'
 import nest from '../../assets/nest.svg'
 import chase from '../../assets/chase.svg'
 import { useState } from 'react'
+import { CountingNumber } from '@animate-ui/react/primitives/texts/counting-number'
+import { AutoHeight } from '@animate-ui/react/primitives/effects/auto-height'
 import { filterOptions, projects, type Category } from '../../data/projects'
 import './projects.css'
 
@@ -71,15 +73,15 @@ export default function Projects() {
               </button>
             ))}
             <div className="filter-results">
-              <span role="status"><span className="filter-count" key={results.length}>{results.length}</span> {results.length === 1 ? 'project' : 'projects'}</span>
+              <span role="status"><CountingNumber number={results.length} initiallyStable transition={{ type: "tween", duration: 0.25 }} /> {results.length === 1 ? 'project' : 'projects'}</span>
               <button type="button" className="filter-clear" onClick={() => setSelected(emptySelection())}>Clear all</button>
             </div>
           </div>
-          <div id="filter-options" hidden={!open}>
+          <AutoHeight id="filter-options" deps={[open]}>
             {open && <div className="filter-options" role="group" aria-label={open}>
               {filterOptions[open].map(value => <button key={value} type="button" className="filter-chip" aria-pressed={selected[open].includes(value)} onClick={() => toggle(open, value)}><OptionIcon value={value} />{value}</button>)}
             </div>}
-          </div>
+          </AutoHeight>
         </div>
         {results.length === 0 ? <p className="project-empty">No projects match your filters. Try changing your selection or clearing all filters.</p> :
           <div className="project-gallery">
