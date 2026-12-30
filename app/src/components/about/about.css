@@ -49,15 +49,16 @@
 .about-roles { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .3em; font-size: clamp(1.4rem, 4vw, 2.5rem); font-weight: 600; line-height: 1.4; }
 .about-roles-accessible { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .about-role-window { display: inline-block; height: 1.4em; overflow: hidden; color: var(--color-lavender); vertical-align: bottom; max-width: 100%; }
-.about-role-track { display: grid; animation: about-role-roll 15s infinite; }
+.about-role-track { display: grid; animation: about-role-roll 18s infinite; }
 .about-role-track > span { display: block; height: 1.4em; white-space: nowrap; }
 @keyframes about-role-roll {
-  0%, 16% { transform: translateY(0); }
-  20%, 36% { transform: translateY(-1.4em); }
-  40%, 56% { transform: translateY(-2.8em); }
-  60%, 76% { transform: translateY(-4.2em); }
-  80%, 96% { transform: translateY(-5.6em); }
-  100% { transform: translateY(-7em); }
+  0.000%, 13.333% { transform: translateY(-0.0em); }
+  16.667%, 30.000% { transform: translateY(-1.4em); }
+  33.333%, 46.667% { transform: translateY(-2.8em); }
+  50.000%, 63.333% { transform: translateY(-4.2em); }
+  66.667%, 80.000% { transform: translateY(-5.6em); }
+  83.333%, 96.667% { transform: translateY(-7.0em); }
+  100% { transform: translateY(-8.4em); }
 }
 .cosmic-paused .about-role-track { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
@@ -65,3 +66,9 @@
   .about-roles > [aria-hidden="true"] { display: none; }
   .about-roles-accessible { position: static; width: auto; height: auto; overflow: visible; clip-path: none; white-space: normal; }
 }
+
+.about-detail .about-copy { gap: var(--space-4); }
+.about-detail .about-copy h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+.about-detail .about-copy h3 { font-size: var(--text-lg); margin-top: var(--space-4); }
+.about-detail .about-copy p { color: var(--color-muted-grey); line-height: 1.65; }
+.about-detail .about-copy .project-link { margin-top: var(--space-3); }
