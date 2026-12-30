@@ -5,6 +5,8 @@ import { useState } from 'react'
 import { CountingNumber } from '@animate-ui/react/primitives/texts/counting-number'
 import { AutoHeight } from '@animate-ui/react/primitives/effects/auto-height'
 import { filterOptions, projects, type Category } from '../../data/projects'
+import SpotlightCard from '../react-bits/SpotlightCard'
+import BlurText from '../react-bits/BlurText'
 import './projects.css'
 
 const artwork: Record<string, string> = { focus, nest, chase }
@@ -61,7 +63,7 @@ export default function Projects() {
       <div className="container projects-inner">
         <div className="projects-heading">
           <p className="eyebrow">Selected work</p>
-          <h2 id="projects-title">Ideas into experiences.</h2>
+          <h2 id="projects-title"><BlurText text="Ideas into experiences." delay={65} blur={4} distance={8} /></h2>
           <p className="body-large">A collection of projects exploring design, development and everything in between.</p>
         </div>
         <div className="project-filters">
@@ -88,12 +90,12 @@ export default function Projects() {
             {results.map(project => (
               <article className={'project-card project-' + project.id} key={project.id}>
                 <div className="project-artwork" aria-hidden="true"><img src={artwork[project.id]} alt="" loading="lazy" /></div>
-                <div className="project-info">
+                <SpotlightCard className="project-info project-spotlight" spotlightColor="#B59BFF" intensity={0.12} borderGlow={0.25} proximity={0} flare={false}>
                   <p className="eyebrow">{project.discipline} / {project.technology}</p>
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
                   <a className="project-link" href={"#project/" + project.id} aria-label={"View project: " + project.title}>View project <span aria-hidden="true">↗</span></a>
-                </div>
+                </SpotlightCard>
               </article>
             ))}
           </div>}
