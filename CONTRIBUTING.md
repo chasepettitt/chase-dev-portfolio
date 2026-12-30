@@ -9,7 +9,7 @@
 - Figma components: `Logo/Wordmark`.
 - CSS custom properties: kebab case, such as `--color-midnight`.
 - Keep the [brand guidelines](docs/BRAND_GUIDELINES.md) aligned with Figma and implementation.
-- Keep design workflows compatible with Figma Free.
+- Use the shared Figma design system (Professional plan, Full seat). Reuse existing colour variables and text styles; preserve variable IDs when renaming.
 
 ## Git workflow
 
