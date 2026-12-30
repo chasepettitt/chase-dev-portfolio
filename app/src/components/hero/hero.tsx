@@ -1,3 +1,4 @@
+import TypingText from './typing-text'
 import { ShootingStars } from '../cosmic/shooting-stars'
 
 import moon from '../../assets/moon.svg'
@@ -23,6 +24,8 @@ export default function Hero({paused=false}:{paused?:boolean}) {
           <p className="hero-description">
             Exploring the intersection of design, development and accessibility to create thoughtful digital experiences that put people first.
           </p>
+
+          <TypingText paused={paused} />
 
           <div className="hero-actions">
             <Button asChild><a className="hero-primary" href="#projects">
