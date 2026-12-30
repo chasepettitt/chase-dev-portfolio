@@ -5,8 +5,9 @@
 .about-artwork { aspect-ratio: 1; width: 100%; max-width: 480px; display: grid; place-items: center; background: var(--color-graphite); border: 1px solid var(--color-border-subtle); border-radius: var(--radius-2xl); }
 .about-artwork img { width: 83.333%; height: auto; }
 .about-copy { display: grid; gap: var(--space-6); }
-.about-values { margin: 0; padding-inline-start: var(--space-5); display: grid; gap: var(--space-3); }
-.about-values li::marker { color: var(--color-lavender); }
+.about-values { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-4); }
+.about-values li { display: flex; align-items: center; gap: var(--space-3); }
+.about-values li svg { color: var(--color-lavender); flex-shrink: 0; }
 @media (max-width: 1023px) {
   .about { padding-block: var(--space-16); }
   .about-inner, .about-grid { gap: var(--space-8); }
