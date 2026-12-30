@@ -9,6 +9,7 @@ import { AutoHeight } from '@animate-ui/react/primitives/effects/auto-height'
 import { filterOptions, projects, type Category } from '../../data/projects'
 import SpotlightCard from '../react-bits/SpotlightCard'
 import BlurText from '../react-bits/BlurText'
+import TiltedCard from '../react-bits/TiltedCard'
 import './projects.css'
 
 const artwork: Record<string, string> = { focus, nest, chase }
@@ -92,7 +93,7 @@ export default function Projects() {
           <div className="project-gallery">
             {results.map(project => (
               <article className={'project-card project-' + project.id} key={project.id}>
-                <div className="project-artwork" aria-hidden="true"><img src={artwork[project.id]} alt="" loading="lazy" /></div>
+                <div className="project-artwork cosmic-artwork" aria-hidden="true"><TiltedCard imageSrc={artwork[project.id]} altText="" containerHeight="100%" imageHeight="100%" imageWidth="100%" rotateAmplitude={reduced ? 0 : 4} scaleOnHover={reduced ? 1 : 1.015} smoothness={0.75} glare={0.18} glareColor="#B59BFF" shadow={0.2} radius={24} showTooltip={false} gyroscope={false} intro={false} /></div>
                 <SpotlightCard className="project-info project-spotlight" spotlightColor="#B59BFF" intensity={0.12} borderGlow={0.25} proximity={0} flare={false}>
                   <p className="eyebrow">{project.discipline} / {project.technology}</p>
                   <h3>{project.title}</h3>
