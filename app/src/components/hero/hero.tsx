@@ -8,7 +8,7 @@ export default function Hero() {
 
         <div className="hero-content">
           <p className="eyebrow">
-            Content · Design · Technology
+            Designer. Developer. Creator.
           </p>
 
           <h1 id="hero-title" className="display-lg">
@@ -17,15 +17,12 @@ export default function Hero() {
           </h1>
 
           <p className="hero-description">
-            Bringing together content, design and
-            technology to create meaningful,
-            accessible digital experiences.
+            Exploring the intersection of design, development and accessibility to create thoughtful digital experiences that put people first.
           </p>
 
           <div className="hero-actions">
             <a className="hero-primary" href="#projects">
               View projects
-              <span aria-hidden="true">↗</span>
             </a>
 
             <a className="hero-secondary" href="#about">
