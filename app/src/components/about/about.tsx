@@ -1,10 +1,12 @@
 import { Code2, GitBranch, PenTool, Atom, FileCode2 } from 'lucide-react'
 import { OrbitingCircles } from '../cosmic/orbiting-circles'
 import { GlowingStarsBackgroundCard } from '../cosmic/glowing-stars'
-import { SparklesCore } from '../cosmic/sparkles'
+import { lazy, Suspense } from 'react'
 import { useReducedMotion } from 'motion/react'
 import moon from '../../assets/moon.svg'
 import './about.css'
+
+const SparklesCore = lazy(() => import('../cosmic/sparkles').then(module => ({ default: module.SparklesCore })))
 
 export default function About({paused=false}:{paused?:boolean}) {
   const reduced = useReducedMotion()
@@ -13,7 +15,7 @@ export default function About({paused=false}:{paused?:boolean}) {
       <div className="container about-inner">
         <div className="about-heading">
           <p className="eyebrow">Behind the pixels</p>
-          <div className="sparkle-heading"><h2 id="about-title">Curiosity is where it all begins.</h2>{!reduced && !paused && <div aria-hidden="true"><SparklesCore background="transparent" particleColor="#B59BFF" particleDensity={24} minSize={0.5} maxSize={1.5} speed={0.5} /></div>}</div>
+          <div className="sparkle-heading"><h2 id="about-title">Curiosity is where it all begins.</h2>{!reduced && !paused && <div aria-hidden="true"><Suspense fallback={null}><SparklesCore background="transparent" particleColor="#B59BFF" particleDensity={24} minSize={0.5} maxSize={1.5} speed={0.5} /></Suspense></div>}</div>
         </div>
         <div className="about-grid">
           <div className="about-artwork"><img src={moon} alt="" /><OrbitingCircles radius={165} duration={56} iconSize={38}><PenTool size={18}/><Atom size={18}/><GitBranch size={18}/><Code2 size={18}/><FileCode2 size={18}/></OrbitingCircles></div>
