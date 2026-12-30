@@ -1,7 +1,11 @@
+import focus from '../../assets/focus.svg'
+import nest from '../../assets/nest.svg'
+import chase from '../../assets/chase.svg'
 import { useState } from 'react'
 import { filterOptions, projects, type Category } from '../../data/projects'
 import './projects.css'
 
+const artwork: Record<string, string> = { focus, nest, chase }
 const categories = Object.keys(filterOptions) as Category[]
 const emptySelection = (): Record<Category, string[]> => ({ Discipline: [], Technology: [], Difficulty: [] })
 
@@ -51,7 +55,7 @@ export default function Projects() {
           <div className="project-gallery">
             {results.map(project => (
               <article className={'project-card project-' + project.id} key={project.id}>
-                <div className="project-artwork" aria-hidden="true"><span>{project.title.split(' - ')[0]}</span></div>
+                <div className="project-artwork" aria-hidden="true"><img src={artwork[project.id]} alt="" loading="lazy" /></div>
                 <div className="project-info">
                   <p className="eyebrow">{project.discipline} / {project.technology}</p>
                   <h3>{project.title}</h3>
