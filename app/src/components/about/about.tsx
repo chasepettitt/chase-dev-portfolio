@@ -6,14 +6,14 @@ import { useReducedMotion } from 'motion/react'
 import moon from '../../assets/moon.svg'
 import './about.css'
 
-export default function About() {
+export default function About({paused=false}:{paused?:boolean}) {
   const reduced = useReducedMotion()
   return (
     <section id="about" className="section about" aria-labelledby="about-title">
       <div className="container about-inner">
         <div className="about-heading">
           <p className="eyebrow">Behind the pixels</p>
-          <h2 id="about-title" className="sparkle-heading">Curiosity is where it all begins.{!reduced && <span aria-hidden="true"><SparklesCore background="transparent" particleColor="#B59BFF" particleDensity={24} minSize={0.5} maxSize={1.5} speed={0.5} /></span>}</h2>
+          <h2 id="about-title" className="sparkle-heading">Curiosity is where it all begins.{!reduced && !paused && <span aria-hidden="true"><SparklesCore background="transparent" particleColor="#B59BFF" particleDensity={24} minSize={0.5} maxSize={1.5} speed={0.5} /></span>}</h2>
         </div>
         <div className="about-grid">
           <div className="about-artwork"><img src={moon} alt="" /><OrbitingCircles radius={130} duration={48} iconSize={32}><Figma size={18}/><Atom size={18}/><Github size={18}/><Code2 size={18}/><FileCode2 size={18}/></OrbitingCircles></div>
@@ -22,7 +22,7 @@ export default function About() {
             <p className="body-large text-muted">I work in the Civil Service and explore the intersection of content design, development and accessibility. I enjoy turning complex information into clear, thoughtful digital experiences that put people first.</p>
             <p className="body-large text-muted">Chase.dev is my space to experiment, learn and share the things I build along the way.</p>
             <ul className="about-values text-muted">
-              <li><GlowingStarsBackgroundCard>Accessibility first</GlowingStarsBackgroundCard></li>
+              <li>{paused ? 'Accessibility first' : <GlowingStarsBackgroundCard>Accessibility first</GlowingStarsBackgroundCard>}</li>
               <li>Design with intention</li>
               <li>Always learning</li>
             </ul>
