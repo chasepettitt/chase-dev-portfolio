@@ -20,6 +20,7 @@ export default function About() {
               <li>Design with intention</li>
               <li>Always learning</li>
             </ul>
+            <a className="project-link" href="#about-me">More about me <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>

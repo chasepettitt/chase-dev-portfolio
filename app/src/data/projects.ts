@@ -22,7 +22,7 @@ export const projects: Project[] = [
     description: 'A simpler way to discover the right camera.',
     discipline: 'UI/UX design',
     technology: 'Figma',
-    filters: { Discipline: ['UI/UX design'], Technology: ['Figma'], Difficulty: [] },
+    filters: { Discipline: ['UI/UX design'], Technology: ['Figma'], Difficulty: ['Intermediate'] },
   },
   {
     id: 'nest',
@@ -30,7 +30,7 @@ export const projects: Project[] = [
     description: 'Preparing for parenthood with confidence.',
     discipline: 'Product design',
     technology: 'Figma',
-    filters: { Discipline: ['UI/UX design'], Technology: ['Figma'], Difficulty: [] },
+    filters: { Discipline: ['UI/UX design'], Technology: ['Figma'], Difficulty: ['Beginner'] },
   },
   {
     id: 'chase',
@@ -38,6 +38,6 @@ export const projects: Project[] = [
     description: 'A personal space for design, development and curiosity.',
     discipline: 'Design and development',
     technology: 'Figma, React',
-    filters: { Discipline: ['UI/UX design', 'Content design', 'Development', 'Accessibility'], Technology: ['Figma', 'HTML & CSS', 'JavaScript', 'React', 'TypeScript'], Difficulty: [] },
+    filters: { Discipline: ['UI/UX design', 'Content design', 'Development', 'Accessibility'], Technology: ['Figma', 'HTML & CSS', 'JavaScript', 'React', 'TypeScript'], Difficulty: ['Advanced'] },
   },
 ]
