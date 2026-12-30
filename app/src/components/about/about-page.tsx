@@ -1,4 +1,4 @@
-import { ArrowLeft } from 'lucide-react'
+import { ArrowLeft, Code2, PenTool, Accessibility, Atom, GitBranch } from 'lucide-react'
 import moon from '../../assets/moon.svg'
 import './about.css'
 
@@ -9,7 +9,7 @@ export default function AboutPage() {
         <a className="about-back" href="#home"><ArrowLeft size={18} aria-hidden="true" /> Home</a>
         <div className="about-heading">
           <p className="eyebrow">Behind the pixels</p>
-          <h1>Hi, I'm Chase.</h1>
+          <h1 className="about-editorial-title">Hi, I'm Chase.</h1><p className="body-lead text-muted">Curiosity, creativity and a belief that digital experiences should work for everyone.</p>
         </div>
         <div className="about-grid">
           <div className="about-artwork"><img src={moon} alt="" /></div>
@@ -22,6 +22,10 @@ export default function AboutPage() {
             <a className="project-link" href="#projects">Explore my projects</a>
           </div>
         </div>
+        <section className="about-editorial"><p className="eyebrow">My journey</p><h2>From people to pixels.</h2><ol className="about-timeline"><li><h3>Understanding people</h3><p>My Civil Service work informs my interest in clear, accessible information.</p></li><li><h3>Exploring design</h3><p>Turning ideas into thoughtful interfaces and content.</p></li><li><h3>Building and experimenting</h3><p>Developing Chase.dev as a space to learn through practical projects.</p></li></ol></section>
+        <section className="about-editorial"><p className="eyebrow">My toolkit</p><h2>A constellation of interests.</h2><div className="about-constellation"><svg viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true"><path d="M40 80 L120 25 L200 80 L280 25 L360 80 M120 25 L280 25" /></svg>{[{name:'Content design',Icon:PenTool},{name:'Accessibility',Icon:Accessibility},{name:'React',Icon:Atom},{name:'Development',Icon:Code2},{name:'Git',Icon:GitBranch}].map(({name,Icon})=><details key={name}><summary><Icon size={24} aria-hidden="true"/><span>{name}</span></summary><p>Explore this interest in my <a href="#projects">projects</a>.</p></details>)}</div></section>
+        <section className="about-editorial"><p className="eyebrow">Design philosophy</p><h2>People first. Always.</h2><p className="body-large text-muted">Clear content, intentional interactions and accessible experiences matter more than decoration alone.</p></section>
+        <section className="about-editorial"><p className="eyebrow">Currently exploring</p><h2>Learning by making.</h2><p className="body-large text-muted">React, TypeScript, interaction design and accessible content.</p><a className="project-link" href="#projects">Explore my projects ↗</a></section>
       </div>
     </article>
   )
