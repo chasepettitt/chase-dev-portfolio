@@ -119,7 +119,7 @@ Use Midnight text on solid semantic fills; pair status colours with meaningful t
 
 ## UI components
 
-The Figma design draft contains 66 variants across 13 component sets: semantic colour cards (4), buttons (15), text input/search/dropdown/textarea (5 each), checkbox/radio (4 each), tag (3), status badge (4), filter chip (5), project card (3), navigation link (4).
+The Figma design draft contains 74 variants across 14 component sets: semantic colour cards (4), buttons (15), text input/search/dropdown/textarea (5 each), checkbox/radio (4 each), tag (3), status badge (4), filter chip (5), project card (3), navigation link (4), filter category (8). Filter chips now support selection and deselection; the owner confirmed mobile prototype playback after publishing the library update.
 
 Buttons: 48px height, 12px radius, 24px horizontal padding. Form fields: 48px height, 8px radius, 16px horizontal padding; textarea 104px. Focus ring: 2px with 4px gap for button and field examples. Short transitions: 100ms ease-out, respecting reduced motion.
 
@@ -142,35 +142,14 @@ Use established artwork and typography across the portfolio, case studies and so
 ## Figma organisation
 
 - 01 - Brand Foundations
-- 02 - Brand Assets: logo system, icon library, graphic elements, UI components, guideline components and brand applications.
-## Figma organisation
-
-- 01 - Brand Foundations
-- 02 - Brand Assets: logo system, icon library, UI components and brand applications.
-- 03 - Social Media (currently empty)
+- 02 - Brand Assets: logos, icons, graphic elements, UI and guideline components.
+- 03 - Social Media: 14 template masters and supporting components.
 - 04 - Archive
 
-Existing matching solid palette colours were linked to saved variables across the file (78 new bindings). Variable names were updated without changing IDs or colour values. Gradients, mixed paints, instance overrides and non-matching colours were preserved; this is not a complete audit of every paint.
+## Progress - 30 December 2026
 
-## Progress
-
-All 13 Figma guideline sections are populated in draft. The active boards have 1,318 additional exact-value spacing and radius bindings from the final pass, with 1,112 existing bindings preserved, 347 off-scale values retained and no binding errors. Collections contain 19 colours, 30 typography variables, 13 spacing variables and 6 radius variables (68 total). Final visual review, logo transparency correction, actual-size legibility, library publication, export verification and implementation accessibility testing remain outstanding. See [issue #13](https://github.com/chasepettitt/chase-dev-portfolio/issues/13).
-See [issue #13](https://github.com/chasepettitt/chase-dev-portfolio/issues/13) for the remaining brand guidelines checklist. Tone of voice is marked complete by the owner; detailed guidance remains to be transcribed into this document.
+All 13 guideline sections are populated. The library contains 68 variables (19 colours, 30 typography, 13 spacing and 6 radius). The earlier binding pass added 1,318 exact spacing/radius bindings; a subsequent pass added 208 more. Decorative and off-scale values remain for review. Wordmark transparency was corrected and the owner confirmed library publication and the latest filter chip update. Actual-size legibility, export checks, full responsive and implementation accessibility testing remain open. See issue #13 and [design handoff](DESIGN_HANDOFF.md).
 
 ## Design resources
 
 [Brand guidelines in Figma](https://www.figma.com/design/NNoXTjLTvbozAj3P9nSFae)
-
-## Colour palette
-
-The Chase.dev colour palette balances depth, clarity and personality through dark foundations and soft lavender accents.
-
-| Colour | HEX | CSS token |
-| --- | --- | --- |
-| Midnight | `#101014` | `--color-midnight` |
-| Graphite | `#1C1C24` | `--color-graphite` |
-| Electric Lavender | `#B59BFF` | `--color-lavender` |
-| Soft Lilac | `#E3DAFF` | `--color-lilac` |
-| Off-White | `#F5F5F7` | `--color-off-white` |
-| Muted Grey | `#A1A1AA` | `--color-muted-grey` |
-| Subtle Border | `#34343F` | `--color-border-subtle` |
