@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from 'react'
+import { motion, useReducedMotion } from 'motion/react'
 import AboutPage from './components/about/about-page'
 import CaseStudy from './components/case-study/case-study'
 import Header from './components/header/header'
@@ -13,6 +14,7 @@ import { ScrollProgress, ScrollProgressProvider } from '@animate-ui/react/primit
 import './App.css'
 
 function App() {
+  const reduced = useReducedMotion()
   const [hash, setHash] = useState(window.location.hash)
   const projectId = hash.startsWith('#project/') ? hash.slice(9) : null
   const aboutPage = hash === '#about-me'
@@ -46,8 +48,10 @@ function App() {
           <Projects />
           <About />
         </div>
-        {projectId && <CaseStudy id={projectId} />}
-        {aboutPage && <AboutPage />}
+        {detail && <motion.div key={detail} initial={reduced ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : 0.25 }}>
+          {projectId && <CaseStudy id={projectId} />}
+          {aboutPage && <AboutPage />}
+        </motion.div>}
         <Contact />
       </main>
       <Footer />
