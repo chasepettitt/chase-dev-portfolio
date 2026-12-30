@@ -80,3 +80,10 @@
   }
   .header-cta { display: none; }
 }
+
+.site-nav a { gap: var(--space-2); }
+.site-nav a[aria-current="location"] { color: var(--color-lavender); }
+.site-nav a[aria-current="location"]::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.skip-link { position: absolute; top: 8px; left: 8px; z-index: 10; transform: translateY(-200%); padding: 12px 24px; background: var(--color-lavender); color: var(--color-midnight); border-radius: var(--radius-lg); }
+.skip-link:focus { transform: none; }
+@media (prefers-reduced-motion: reduce) { .site-nav a { transition: none; } }
