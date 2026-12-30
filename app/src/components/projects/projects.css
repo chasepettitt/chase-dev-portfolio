@@ -5,7 +5,11 @@
 .filter-toolbar, .filter-options, .filter-results { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-3); }
 .filter-results { margin-inline-start: auto; justify-content: space-between; }
 .filter-category, .filter-chip { min-height: 50px; padding: var(--space-3) var(--space-4); border: 1px solid var(--color-control-border); border-radius: var(--radius-lg); background: transparent; color: var(--color-off-white); cursor: pointer; }
-.filter-category span { color: var(--color-lavender); margin-inline-start: var(--space-2); }
+.filter-category { display: inline-flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.filter-label { display: inline-flex; align-items: center; gap: var(--space-2); }
+.filter-icon, .filter-chevron { flex-shrink: 0; color: var(--color-lavender); }
+.filter-category[aria-expanded="true"] .filter-icon, .filter-category[aria-expanded="true"] .filter-chevron { color: inherit; }
+.filter-category[aria-expanded="true"] .filter-chevron { transform: rotate(180deg); }
 .filter-category[aria-expanded="true"], .filter-chip[aria-pressed="true"] { background: var(--color-lavender); color: var(--color-midnight); border-color: var(--color-lavender); }
 .filter-category[aria-expanded="true"] span { color: inherit; }
 .filter-chip { border-radius: var(--radius-full); }
