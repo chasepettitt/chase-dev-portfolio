@@ -9,6 +9,16 @@ const artwork: Record<string, string> = { focus, nest, chase }
 const categories = Object.keys(filterOptions) as Category[]
 const emptySelection = (): Record<Category, string[]> => ({ Discipline: [], Technology: [], Difficulty: [] })
 
+function FilterIcon({ category }: { category: Category }) {
+  return (
+    <svg className="filter-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+      {category === 'Discipline' ? <><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1" /></> :
+        category === 'Technology' ? <><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16" /></> :
+        <><path d="M5 20v-4M12 20V10M19 20V4" /></>}
+    </svg>
+  )
+}
+
 export default function Projects() {
   const [open, setOpen] = useState<Category | null>(null)
   const [selected, setSelected] = useState(emptySelection)
@@ -37,7 +47,8 @@ export default function Projects() {
           <div className="filter-toolbar">
             {categories.map(category => (
               <button key={category} type="button" className="filter-category" aria-expanded={open === category} aria-controls="filter-options" onClick={() => setOpen(open === category ? null : category)}>
-                {category}{selected[category].length ? ' (' + selected[category].length + ')' : ''} <span aria-hidden="true">{open === category ? '⌃' : '⌄'}</span>
+                <span className="filter-label"><FilterIcon category={category} />{category}{selected[category].length ? ' (' + selected[category].length + ')' : ''}</span>
+                <svg className="filter-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>
               </button>
             ))}
             <div className="filter-results">
