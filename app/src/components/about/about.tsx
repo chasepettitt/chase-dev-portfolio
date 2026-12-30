@@ -1,6 +1,5 @@
-import { Code2, GitBranch, PenTool, Atom, FileCode2 } from 'lucide-react'
+import { Code2, GitBranch, PenTool, Atom, FileCode2, Accessibility, Target, BookOpen } from 'lucide-react'
 import { OrbitingCircles } from '../cosmic/orbiting-circles'
-import { GlowingStarsBackgroundCard } from '../cosmic/glowing-stars'
 import { lazy, Suspense } from 'react'
 import { useReducedMotion } from 'motion/react'
 import moon from '../../assets/moon.svg'
@@ -24,9 +23,9 @@ export default function About({paused=false}:{paused?:boolean}) {
             <p className="body-large text-muted">I work in the Civil Service and explore the intersection of content design, development and accessibility. I enjoy turning complex information into clear, thoughtful digital experiences that put people first.</p>
             <p className="body-large text-muted">Chase.dev is my space to experiment, learn and share the things I build along the way.</p>
             <ul className="about-values text-muted">
-              <li>{paused || reduced ? 'Accessibility first' : <GlowingStarsBackgroundCard>Accessibility first</GlowingStarsBackgroundCard>}</li>
-              <li>{paused || reduced ? 'Design with intention' : <GlowingStarsBackgroundCard>Design with intention</GlowingStarsBackgroundCard>}</li>
-              <li>{paused || reduced ? 'Always learning' : <GlowingStarsBackgroundCard>Always learning</GlowingStarsBackgroundCard>}</li>
+              <li><Accessibility size={20} aria-hidden="true" /><span>Accessibility first</span></li>
+              <li><Target size={20} aria-hidden="true" /><span>Design with intention</span></li>
+              <li><BookOpen size={20} aria-hidden="true" /><span>Always learning</span></li>
             </ul>
             <a className="project-link" href="#about-me">More about me <span aria-hidden="true">↗</span></a>
           </div>
