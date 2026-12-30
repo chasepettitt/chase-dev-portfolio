@@ -64,7 +64,7 @@ Space Grotesk Bold for headings and display; Manrope for body and UI text.
 - Proposed minimum digital widths: wordmark 120px; secondary mark 32px. Final actual-size legibility review remains outstanding.
 - Incorrect usage: do not distort, recolour, rotate or use low-contrast logo treatments.
 
-## Iconography (in progress)
+## Iconography
 
 Use Lucide outline icons with proportional stroke weights.
 
@@ -77,7 +77,9 @@ Use Lucide outline icons with proportional stroke weights.
 - Electric Lavender: actions and emphasis.
 - Off-White: general navigation.
 - Muted Grey: supporting information.
-- Functional examples and incorrect usage guidance remain in progress. Review legibility and contrast at actual sizes.
+- Functional examples: search field with a leading search icon, filter button with a leading funnel icon, and primary action with a trailing arrow-up-right icon. Examples use 48px control height and 8px corner radius.
+- Incorrect usage: avoid unapproved recolouring, low contrast and distortion. Preserve icon proportions and use clear labels alongside icons where appropriate.
+- Iconography guidance is complete in Figma. Review legibility and contrast at actual sizes during accessibility testing.
 
 ## Figma organisation
 
