@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react'
+import { motion, useReducedMotion } from 'motion/react'
 import wordmark from '../../assets/wordmark.svg'
 
 import './header.css'
 
 export default function Header() {
+  const reduced = useReducedMotion()
   const [current, setCurrent] = useState(window.location.hash || '#home')
   useEffect(() => {
     const update = () => setCurrent(window.location.hash || '#home')
@@ -20,9 +22,9 @@ export default function Header() {
         </a>
 
         <nav className="site-nav" aria-label="Main navigation">
-          <a href="#home" aria-current={current === "#home" ? "location" : undefined}>Home</a>
-          <a href="#projects" aria-current={(current === "#projects" || current.startsWith("#project/")) ? "location" : undefined}>Projects</a>
-          <a href="#about-me" aria-current={current === "#about-me" ? "location" : undefined}>About</a>
+          <a href="#home" aria-current={current === "#home" ? "location" : undefined}>{(current === "#home" ? "location" : undefined) && <motion.span aria-hidden="true" className="nav-active-background" layoutId={reduced ? undefined : "nav-active-background"} transition={{ duration: reduced ? 0 : 0.25 }} /> }<span className="nav-label">Home</span></a>
+          <a href="#projects" aria-current={(current === "#projects" || current.startsWith("#project/")) ? "location" : undefined}>{((current === "#projects" || current.startsWith("#project/")) ? "location" : undefined) && <motion.span aria-hidden="true" className="nav-active-background" layoutId={reduced ? undefined : "nav-active-background"} transition={{ duration: reduced ? 0 : 0.25 }} /> }<span className="nav-label">Projects</span></a>
+          <a href="#about-me" aria-current={current === "#about-me" ? "location" : undefined}>{(current === "#about-me" ? "location" : undefined) && <motion.span aria-hidden="true" className="nav-active-background" layoutId={reduced ? undefined : "nav-active-background"} transition={{ duration: reduced ? 0 : 0.25 }} /> }<span className="nav-label">About</span></a>
         </nav>
 
         <a className="header-cta" href="#contact">
