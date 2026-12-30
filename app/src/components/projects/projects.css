@@ -44,3 +44,7 @@
 
 .project-link { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; justify-self: start; color: var(--color-lavender); text-decoration: none; }
 .project-link:hover { text-decoration: underline; }
+
+.filter-chip { display: inline-flex; align-items: center; gap: var(--space-2); }
+.filter-option-icon { flex-shrink: 0; color: var(--color-lavender); }
+.filter-chip[aria-pressed="true"] .filter-option-icon { color: inherit; }
