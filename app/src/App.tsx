@@ -12,6 +12,7 @@ import Footer from './components/footer/footer'
 import Starfield from './components/starfield/starfield'
 import { ScrollProgress, ScrollProgressProvider } from '@animate-ui/react/primitives/scroll-progress'
 import './App.css'
+import './components/cosmic/cosmic.css'
 
 function App() {
   const reduced = useReducedMotion()
