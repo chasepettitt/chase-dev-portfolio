@@ -12,7 +12,8 @@ function App() {
     <>
       <Header />
 
-      <main id="home">
+      <main id="main-content" tabIndex={-1}>
+        <div id="home" />
         <Hero />
         <Projects />
         <About />
