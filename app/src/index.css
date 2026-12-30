@@ -15,6 +15,20 @@
   --color-muted-grey: #A1A1AA;
   --color-border-subtle: #34343F;
 
+  /* Semantic and interactive colours */
+  --color-success: #86EFAC;
+  --color-error: #F87171;
+  --color-warning: #FCD34D;
+  --color-information: #93C5FD;
+  --color-interactive-default: var(--color-lavender);
+  --color-interactive-hover: var(--color-lilac);
+  --color-interactive-pressed: #9580D4;
+  --color-focus-ring: var(--color-lavender);
+  --color-disabled-surface: var(--color-border-subtle);
+  --color-disabled-text: var(--color-muted-grey);
+  --color-on-accent: var(--color-midnight);
+  --color-control-border: var(--color-muted-grey);
+
   /* Font families */
   --font-heading: 'Space Grotesk', sans-serif;
   --font-body: 'Manrope', sans-serif;
@@ -121,7 +135,7 @@ img {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-lavender);
+  outline: 2px solid var(--color-focus-ring);
   outline-offset: 4px;
 }
 
@@ -227,4 +241,15 @@ h5 {
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
+}
+
+/* Reference layout margins */
+@media (min-width: 1024px) {
+  :root { --container-padding: clamp(32px, 5.556vw, 80px); }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  :root { --container-padding: 32px; }
+}
+@media (max-width: 767px) {
+  :root { --container-padding: 20px; }
 }
