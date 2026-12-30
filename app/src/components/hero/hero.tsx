@@ -4,10 +4,10 @@ import moon from '../../assets/moon.svg'
 import { GradientText } from '@animate-ui/react/primitives/texts/gradient'
 import { Button } from '@animate-ui/react/primitives/buttons/button'
 import './hero.css'
-export default function Hero() {
+export default function Hero({paused=false}:{paused?:boolean}) {
   return (
     <section className="hero section" aria-labelledby="hero-title">
-      <ShootingStars />
+      {!paused && <ShootingStars />}
       <div className="container hero-inner">
 
         <div className="hero-content">
