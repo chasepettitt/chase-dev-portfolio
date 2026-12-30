@@ -1,5 +1,7 @@
 
 import moon from '../../assets/moon.svg'
+import { GradientText } from '@animate-ui/react/primitives/texts/gradient'
+import { Button } from '@animate-ui/react/primitives/buttons/button'
 import './hero.css'
 export default function Hero() {
   return (
@@ -13,7 +15,7 @@ export default function Hero() {
 
           <h1 id="hero-title" className="display-lg">
             Design with purpose.
-            <span className="hero-tagline">Build with curiosity.</span>
+            <GradientText className="hero-tagline" text="Build with curiosity." gradient="linear-gradient(90deg, #B59BFF, #E3DAFF, #B59BFF)" />
           </h1>
 
           <p className="hero-description">
@@ -21,13 +23,13 @@ export default function Hero() {
           </p>
 
           <div className="hero-actions">
-            <a className="hero-primary" href="#projects">
+            <Button asChild><a className="hero-primary" href="#projects">
               View projects
-            </a>
+            </a></Button>
 
-            <a className="hero-secondary" href="#about">
+            <Button asChild><a className="hero-secondary" href="#about">
               About me
-            </a>
+            </a></Button>
           </div>
         </div>
 
