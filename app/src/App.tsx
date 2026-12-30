@@ -9,6 +9,7 @@ import Projects from './components/projects/projects'
 import Contact from './components/contact/contact'
 import Footer from './components/footer/footer'
 import Starfield from './components/starfield/starfield'
+import { ScrollProgress, ScrollProgressProvider } from '@animate-ui/react/primitives/scroll-progress'
 import './App.css'
 
 function App() {
@@ -33,6 +34,9 @@ function App() {
   return (
     <>
       <Starfield />
+      <ScrollProgressProvider global>
+        <ScrollProgress aria-hidden="true" style={{ position: 'fixed', top: 0, left: 0, height: 2, background: '#B59BFF', zIndex: 100, pointerEvents: 'none' }} />
+      </ScrollProgressProvider>
       <Header />
 
       <main id="main-content" tabIndex={-1}>
